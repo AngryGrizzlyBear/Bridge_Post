@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>From Inspiration to Actualization - Bridge's Blog</title>
+    <link rel="stylesheet" href="../styles.css">
+    <script type="module" src="../scripts/main.js"></script>
+</head>
+
+<body>
+    <header>
+        <p>Bridge's Blog</p>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <article>
+            <h1>From Inspiration to Actualization</h1>
+            <p><time datetime="2026-11-11">November 11th, 2026</time></p>
+            <p id="reading-time"></p>
+            <p>Eleven years ago, I started learning to code. Ever since then, I wanted to create a blog. I just didn't
+                know how! To me, a blog is a space on the internet that someone builds to call their own. <a
+                    href="https://www.taniarascia.com/">Tania Rascia's blog</a> (which I highly recommend) encouraged me
+                on this exact
+                thought years ago. It's changed with her over the years. As she grew as a developer, so did her blog,
+                and her design choices say a lot about what she was thinking when she made them.</p>
+            <p>While building a blog looks fun and dandy (and it is), a lot of work goes into making one. I took class
+                after class on HTML, CSS, and JavaScript, and every time I reached the harder concepts I'd stall. The
+                problem for me wasn't the topics being taught, it was the lack of exercises and repetition to make
+                anything stick. Of course, teachers would recommend doing this on my own time, but I didn't exactly know
+                how or where to start. I'd go down rabbit holes and come to the conclusion that I'd also need to be a
+                UX/UI designer, or learn a specific language for a specific thing: the type of thoughts that would run
+                me (and maybe you) in circles. The good news is I don't have to be all these things, and neither do you.
+                The only thing needed is a goal, the basics, and starting small.</p>
+            <p>
+                I learned that I can make a blog with HTML, CSS, and JavaScript, and then move on to more advanced
+                practices
+                <em>while</em> building it. I'm enjoying the "learn as you go" approach, and I hope the effort shows in one way
+                or
+                another.
+            </p>
+
+            <p>
+                I've learned that it's easier to mirror things that inspire me. For example, there's a template called
+                <a href="https://vercel.com/templates/other/astro-micro">Astro Micro</a> whose look I really liked.
+                My goal is to
+                eventually work in React and Next.js, but for now I wondered if I could recreate that feel from the
+                ground
+                up, by hand, in my own style.
+                (Someday I'd like to build something like
+                <a href="https://vercel.com/templates/nuxt/alpine">Alpine</a>, which looks extremely cool. Noted for
+                later.)
+            </p>
+            <p>
+                Then I set out to make a plan. You can use anything to make a plan, from a piece of paper to a Markdown
+                file. Planning is always important. It's your map from point A to point B. For me, the map for October
+                was
+                simple. For starters:
+            </p>
+            <ol>
+                <li>I wanted to learn how to make CSS custom properties and understand how they work.</li>
+                <li>I wanted better practice with media queries.</li>
+                <li>I wanted to understand what <code>export default</code> is for, and how it differs from a plain <code>export</code>.</li>
+                <li>I wanted to understand try/catch: when to use it and why.</li>
+                <li>I wanted to get better at DOM manipulation.</li>
+            </ol>
+
+            <p>
+                From there, a second set of questions arose.
+            </p>
+
+            <ol>
+                <li>What colors will I use for my custom properties?</li>
+                <li>At what screen width will the layout change most?</li>
+                <li>What useful function could I write that would use import and export properly?</li>
+                <li>What would be a good safety net to practice try/catch on?</li>
+                <li>What would I actually be manipulating on the page?</li>
+            </ol>
+
+            <p>Once I had my questions, I could set out to find answers.</p>
+            <ol>
+                <li>Forest-like colors. I love green, so I searched the web for a palette picker and built my tokens
+                    from
+                    there.</li>
+                <li>I went desktop-first: the wide layout is the default, and one media query stacks the header below
+                    40rem so it looks right on a phone.</li>
+                <li>A function that calculates reading time from the number of words on the page.</li>
+                <li>A try/catch that logs a clear message if there's no article on the page for the reading-time
+                    function to
+                    read.</li>
+                <li>The reading-time slot itself. The script finds the article, reads its text, and writes "3 min read"
+                    into
+                    an empty paragraph under the date. That's the DOM manipulation, and it's live on every post,
+                    including this
+                    one.</li>
+            </ol>
+
+            <p>
+                Once I had my answers in order, I got to work. My routine was to code four days a week, have Claude
+                review
+                my code and explain anything I didn't understand, and use Fridays for retros. All the code on this site
+                is
+                code I wrote. I built five pages in semantic HTML, a dark theme, a responsive header, and the
+                reading-time
+                feature. The three LVO articles are placeholders so I had something real enough to test against. I did
+                go to
+                LVO and had a great time, but the champions, awards, and numbers in those posts are made up. I invented
+                them
+                for the sake of having something to build with.
+            </p>
+
+            <p>
+
+                What actually surprised me was how difficult it is to remain consistent. Every new day posed a new
+                challenge. Some days my memory was sharp and I'd recall things from previous lessons. Other days I
+                struggled
+                to remember what I'd been doing the day before. Mind you, all of this happens after work, chores, and
+                everything else, so my brain is fried by the time I sit down. I showed up anyway and stayed committed,
+                but
+                boy, did I struggle. There were days, especially during the try/catch exercises, where I'd completely
+                forget
+                how to write one and have to look it up. There were days I'd export incorrectly and get lost, and have
+                to
+                look at other code to see how it worked, or have Claude explain in detail where I went wrong and why. I
+                had
+                more failures than successes at first, but I kept going. Eventually the positive experiences started
+                outnumbering the negative ones, and concepts I didn't grasp early on are slowly but surely sticking with
+                active use. This month-long journey has been very rewarding. This blog might not be much by most
+                standards,
+                but I'm proud to have written my own little corner in the massive sea known as the internet. It's enough
+                for
+                me.
+
+            </p>
+            <p>
+                So if you decide to do something, don't worry about what someone else has to say about your project. Do
+                it
+                for yourself first and enjoy the process. It doesn't matter what it looks like to anyone else. What
+                matters
+                is how it makes you feel while you're doing it, and what you get to look at when you're finished.</p>
+
+            <p>Have fun out there and get to building!</p>
+
+            <p>See ya'!</p>
+            <footer>
+                <ul aria-label="tags">
+                    <li>learning</li>
+                    <li>javascript</li>
+                    <li>css</li>
+                </ul>
+            </footer>
+        </article>
+
+    </main>
+    <footer>
+        <p>© 2026 Bridge.</p>
+    </footer>
+</body>
+
+</html>
