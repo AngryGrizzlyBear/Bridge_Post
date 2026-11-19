@@ -1,0 +1,30 @@
+[
+    {
+        "title": "From Inspiration to Actualization",
+        "date": "2026-11-11",
+        "url": "entries/october-recap.html",
+        "summary": "What October taught me about building this blog.",
+        "tags": ["learning", "css", "javascript"]
+    },
+        {
+        "title": "Las Vegas Open Concludes",
+        "date": "2026-10-04",
+        "url": "entries/LVO-concludes.html",
+        "summary": "Summarizing Las Vegas Open after it ends.",
+        "tags": ["miniatures", "paint", "warhammer"]
+    },
+        {
+        "title": "Las Vegas Open Day Two Round Up!",
+        "date": "2026-10-03",
+        "url": "entries/LVO-exceeded-expectations.html",
+        "summary": "The joys of attending LVO in the middle of it running.",
+        "tags": ["miniatures", "paint", "warhammer"]
+    },
+        {
+        "title": "LVO is Fun!",
+        "date": "2026-10-02",
+        "url": "entries/LVO-is-fun.html",
+        "summary": "Summarizing the start of LVO.",
+        "tags": ["miniatures", "paint", "warhammer"]
+    }
+]
